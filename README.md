@@ -8,3 +8,5 @@ The README.md (use my template)
 /static/js/dashboard.js
 /static/css/style.css
 /templates/dashboard.html
+git clone https://github.com/your-username/qa-evaluation-dashboard.git
+cd qa-evaluation-dashboard
